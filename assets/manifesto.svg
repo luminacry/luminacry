@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 276" width="1200" height="276" fill="none">
+  <defs>
+    <linearGradient id="panel-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+
+    <radialGradient id="left-glow" cx="15%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="right-glow" cx="85%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rim-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="rim-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="bar-kotlin" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="bar-flutter" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="bar-cpp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="bar-python" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="bar-ts" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <clipPath id="clip-left"><rect x="0" y="0" width="696" height="276" rx="16"/></clipPath>
+    <clipPath id="clip-right"><rect x="0" y="0" width="480" height="276" rx="16"/></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, ui-monospace, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dot { animation: pulseDot 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- LEFT PANEL: BUILD PRINCIPLES -->
+  <g transform="translate(0, 0)">
+    <g clip-path="url(#clip-left)">
+      <rect x="0" y="0" width="696" height="276" fill="url(#panel-bg)"/>
+      <rect x="0" y="0" width="696" height="276" fill="url(#left-glow)"/>
+    </g>
+    <rect x="1" y="1" width="694" height="274" rx="16" fill="none" stroke="url(#rim-left)" stroke-width="1.2"/>
+
+    <!-- Header -->
+    <circle class="dot" cx="30" cy="30" r="4" fill="#A78BFA"/>
+    <text x="44" y="34" class="mono" font-size="12" font-weight="700" fill="#C4B5FD" letter-spacing="0.8">BUILD PRINCIPLES // HOW I ENGINEER</text>
+    <line x1="26" y1="48" x2="670" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Axiom 01 -->
+    <rect x="26" y="66" width="32" height="24" rx="6" fill="#1E1B4B" stroke="#6366F1" stroke-opacity="0.5"/>
+    <text x="42" y="82" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#A78BFA">01</text>
+    <text x="72" y="81" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Design Systems Before Pixels</text>
+    <text x="72" y="100" class="sans" font-size="13" fill="#94A3B8">Tokenized color, spacing &amp; motion primitives built to scale across surfaces.</text>
+
+    <!-- Axiom 02 -->
+    <rect x="26" y="116" width="32" height="24" rx="6" fill="#082F49" stroke="#22D3EE" stroke-opacity="0.5"/>
+    <text x="42" y="132" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#22D3EE">02</text>
+    <text x="72" y="131" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Abstraction Without Blindness</text>
+    <text x="72" y="150" class="sans" font-size="13" fill="#94A3B8">Ship fast in modern frameworks while mastering the native runtime below.</text>
+
+    <!-- Axiom 03 -->
+    <rect x="26" y="166" width="32" height="24" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="42" y="182" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#818CF8">03</text>
+    <text x="72" y="181" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Smoothness Is an Architecture Problem</text>
+    <text x="72" y="200" class="sans" font-size="13" fill="#94A3B8">Predictable state, minimal allocations &amp; zero-jank frame pacing by default.</text>
+
+    <!-- Axiom 04 -->
+    <rect x="26" y="216" width="32" height="24" rx="6" fill="#064E3B" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="42" y="232" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#34D399">04</text>
+    <text x="72" y="231" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Local-First, High-Leverage Tooling</text>
+    <text x="72" y="250" class="sans" font-size="13" fill="#94A3B8">Automate repetitive engineering friction with fast CLIs &amp; AI agents.</text>
+  </g>
+
+  <!-- RIGHT PANEL: CAPABILITY SPECTRUM -->
+  <g transform="translate(720, 0)">
+    <g clip-path="url(#clip-right)">
+      <rect x="0" y="0" width="480" height="276" fill="url(#panel-bg)"/>
+      <rect x="0" y="0" width="480" height="276" fill="url(#right-glow)"/>
+    </g>
+    <rect x="1" y="1" width="478" height="274" rx="16" fill="none" stroke="url(#rim-right)" stroke-width="1.2"/>
+
+    <!-- Header -->
+    <circle class="dot" cx="28" cy="30" r="4" fill="#22D3EE"/>
+    <text x="42" y="34" class="mono" font-size="12" font-weight="700" fill="#67E8F9" letter-spacing="0.8">CAPABILITY SPECTRUM</text>
+    <text x="454" y="34" text-anchor="end" class="mono" font-size="11" fill="#64748B">ACTIVE // 2026</text>
+    <line x1="24" y1="48" x2="456" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Row 1: Kotlin / Compose -->
+    <text x="24" y="76" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">Kotlin / Compose</text>
+    <text x="456" y="76" text-anchor="end" class="mono" font-size="11" fill="#22D3EE">NATIVE UI</text>
+    <rect x="24" y="84" width="432" height="7" rx="3.5" fill="#131B2E"/>
+    <rect x="24" y="84" width="410" height="7" rx="3.5" fill="url(#bar-kotlin)"/>
+
+    <!-- Row 2: Flutter / Dart -->
+    <text x="24" y="116" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">Flutter / Dart</text>
+    <text x="456" y="116" text-anchor="end" class="mono" font-size="11" fill="#38BDF8">CROSS-UI</text>
+    <rect x="24" y="124" width="432" height="7" rx="3.5" fill="#131B2E"/>
+    <rect x="24" y="124" width="372" height="7" rx="3.5" fill="url(#bar-flutter)"/>
+
+    <!-- Row 3: C++ / Native -->
+    <text x="24" y="156" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">C++ / Systems</text>
+    <text x="456" y="156" text-anchor="end" class="mono" font-size="11" fill="#C4B5FD">RUNTIME</text>
+    <rect x="24" y="164" width="432" height="7" rx="3.5" fill="#131B2E"/>
+    <rect x="24" y="164" width="342" height="7" rx="3.5" fill="url(#bar-cpp)"/>
+
+    <!-- Row 4: Python / AI -->
+    <text x="24" y="196" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">Python / Agents</text>
+    <text x="456" y="196" text-anchor="end" class="mono" font-size="11" fill="#34D399">AUTOMATION</text>
+    <rect x="24" y="204" width="432" height="7" rx="3.5" fill="#131B2E"/>
+    <rect x="24" y="204" width="390" height="7" rx="3.5" fill="url(#bar-python)"/>
+
+    <!-- Row 5: TypeScript / Node -->
+    <text x="24" y="236" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">TypeScript / Node</text>
+    <text x="456" y="236" text-anchor="end" class="mono" font-size="11" fill="#A78BFA">FULL-STACK</text>
+    <rect x="24" y="244" width="432" height="7" rx="3.5" fill="#131B2E"/>
+    <rect x="24" y="244" width="368" height="7" rx="3.5" fill="url(#bar-ts)"/>
+  </g>
+</svg>
